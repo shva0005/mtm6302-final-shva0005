@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Log with Weekly Goal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Workout Log <span>With</span> <span>Weekly Goal</span></h1>
+    </header>
+    <main>
+      <section class="goal">
+        <h2>Weekly Workout Goal</h2>
+        <p>From Monday to Sunday</p>
+        <form id="goalform">
+          <input type="number" id="goalinput" min="1" placeholder="Type Desired Goal....">
+          <button>Save Goal</button>
+        </form>
+      </section>
+      <section class="progress">
+        <h2 id="progresstext">0 / 0 Minutes Completed!</h2>
+        <p id="progressmessage">You're getting there big boy!</p>
+        <div class="bar">
+          <div id="fill" style="width:0%"></div>
+        </div>
+      </section>
+      <section class="add">
+        <h2>Add Workout</h2>
+        <form id="workoutform">
+          <label for="name">Exercise name</label>
+          <input type="text" id="name" placeholder="e.g. Bench press">
+          <label for="type">Type</label>
+          <select id="type">
+            <option value="">Choose a type...</option>
+            <option>Cardio</option>
+            <option>Strength</option>
+            <option>Stretching</option>
+          </select>
+          <label for="minutes">Minutes</label>
+          <input type="number" id="minutes" min="1" max="300" placeholder="1-300">
+          <label for="date">Date</label>
+          <input type="date" id="date">
+          <button>Add Workout</button>
+          <p id="formmessage"></p>
+        </form>
+      </section>
+      <section class="list">
+        <h2>Your Workouts</h2>
+        <label for="filter">Filter by type</label>
+        <select id="filter">
+          <option value="all">All</option>
+          <option>Cardio</option>
+          <option>Strength</option>
+          <option>Stretching</option>
+        </select>
+        <ul id="workoutlist"></ul>
+      </section>
+      <section class="clear">
+        <button id="clearall">CLEAR ALL</button>
+        <p id="clearmessage"></p>
+      </section>
+    </main>
+  </body>
+</html>
